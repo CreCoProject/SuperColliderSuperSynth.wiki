@@ -146,10 +146,77 @@ https://doc.sccode.org/Classes/PMOsc.html
 
 https://doc.sccode.org/Classes/Klang.html
 
-Sound Filters
-Subtractive Synthesis
-SuperCollider Filters
-Sound Envelope
-Additive Synthesis
-Overtones
-Amplitude Modulation
+## Sound Filters
+https://producerhive.com/music-production-recording-tips/audio-filter-types/
+
+https://www.edmprod.com/audio-filters/
+
+https://en.wikipedia.org/wiki/Audio_filter
+
+https://en.wikipedia.org/wiki/Electronic_filter
+
+https://en.wikipedia.org/wiki/Analogue_filter
+
+## Subtractive Synthesis
+https://www.roland.com/uk/blog/guide-to-subtractive-synthesis/?lang=en-GB
+
+https://musictech.com/guides/essential-guide/what-is-subtractive-synthesis/
+
+https://www.thomann.de/gb/onlineexpert_page_synthesizers_subtractive_synthesis.html
+
+https://alijamieson.co.uk/2021/12/19/forgive-me-lord-for-i-have-synth-a-guide-to-subtractive-synthesis/
+
+https://musictech.com/guides/buyers-guide/the-best-subtractive-synths/
+
+## SuperCollider Filters
+https://doc.sccode.org/Classes/Filter.html
+
+https://doc.sccode.org/Classes/LPF.html
+
+https://doc.sccode.org/Classes/BPF.html
+
+https://doc.sccode.org/Classes/BRF.html
+
+https://doc.sccode.org/Classes/HPF.html
+
+## Sound Envelope
+https://www.britannica.com/science/envelope-sound
+
+https://en.wikipedia.org/wiki/Envelope_(music)
+
+https://www.teachmeaudio.com/recording/sound-reproduction/sound-envelopes
+
+https://www.makeuseof.com/what-is-envelope-in-music-adsr-explained/
+
+https://mybudgetstudio.com/what-is-sound-envelope-adsr-explained-with-example
+
+## Additive Synthesis
+https://en.wikipedia.org/wiki/Additive_synthesis
+
+https://www.soundonsound.com/techniques/introduction-additive-synthesis
+
+https://blog.native-instruments.com/what-is-additive-synthesis/
+
+https://www.musicianonamission.com/additive-synthesis-subtractive-synthesis/
+
+## Overtones
+https://en.wikipedia.org/wiki/Overtone
+
+http://www.sengpielaudio.com/calculator-harmonics.htm
+
+https://www.learner.org/series/exploring-the-world-of-music/timbre-the-color-of-music/
+
+https://www.britannica.com/science/overtone
+
+https://www.britannica.com/science/sound-physics/Overtones
+
+## Amplitude Modulation
+https://en.wikipedia.org/wiki/Amplitude_modulation
+
+https://www.sciencedirect.com/topics/engineering/amplitude-modulation
+
+https://saving.em.keysight.com/en/knowledge/glossary/oscilloscopes/what-is-amplitude-modulation
+
+https://sites.google.com/site/digisynthi/concepts/synthesis/amplitude-modulation
+
+https://www.soundonsound.com/techniques/amplitude-modulation
