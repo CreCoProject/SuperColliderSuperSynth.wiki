@@ -8,15 +8,15 @@ It realize the following Synth Paradigms:
 ### 1. Sampling 
 With the possibility to play each possible Wav File
 
-### Frequency Modulation
+### 2. Frequency Modulation
 The Sampling  File Can been played with different Speed.
 This Speed can been modulated with a Sinusoidal Function
 
-### Subtractive Filtering
+### 3. Subtractive Filtering
 The five Overtones to a second Frequencies can been Filtered.
 The filtering can been modulated with a each separated Envelope. 
 
-### Additive Filtering
+### 4. Additive Filtering
 This Overtones can been new up-addition with each Overtone
 becomes a seperate Envelope of his Amplitude 
 
